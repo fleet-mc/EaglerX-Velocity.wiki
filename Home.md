@@ -1,1 +1,1 @@
-Welcome to the EaglerX-Velocity wiki!
+Click on wiki tab please~!
